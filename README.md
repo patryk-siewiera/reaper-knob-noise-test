@@ -24,6 +24,21 @@ The rendered file and its containing folder are placed under `<script dir>/mixdo
 1. Copy `reaper-knob-noise-test.lua` anywhere on your machine (e.g. your REAPER Scripts folder).
 2. Open REAPER → **Actions** → **ReaScript: Load...** → select the file → **Run**.
 
+## Usage
+
+1. Open REAPER's **FX browser** (right-click a track → **Add FX**, or **View → FX Browser**).
+2. Find the plugin you want to test, right-click it, and choose **Rename plugin** — this shows you the exact name REAPER uses internally.
+3. Copy that name.
+4. Open `reaper-knob-noise-test.lua` in a text editor and replace the placeholder in:
+   ```lua
+   local PLUGIN_NAME = "--plugin--name--" -- exact name as shown in REAPER's FX browser
+   ```
+   with the name you copied, e.g.:
+   ```lua
+   local PLUGIN_NAME = "VST3: Surge XT (Surge Synth Team)"
+   ```
+5. Save the script and run it via **Actions → ReaScript: Run** (or re-load it).
+
 ## Configuration
 
 All options are at the top of the script.
